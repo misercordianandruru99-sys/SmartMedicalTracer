@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nama Pasien"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroupDevice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbThermometer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Termometer Digital"/>
+
+        <RadioButton
+            android:id="@+id/rbOximeter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Oksimeter"/>
+
+        <RadioButton
+            android:id="@+id/rbTensimeter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tensimeter"/>
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/etValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nilai Pengukuran"
+        android:inputType="numberDecimal"/>
+
+    <Button
+        android:id="@+id/btnProcess"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PROSES DAN KIRIM"/>
+</LinearLayout>
